@@ -638,7 +638,7 @@ If no sufficiently good video exists for a particular topic:
 
 Do not force me to watch a low-quality video merely to fill a coverage gap.
 
-## 6.4. DAILY VIDEO LEARNING SCHEDULE
+## 6.4.1 DAILY RESOURCE COMPLETION REQUIREMENTS
 
 **Mandatory daily resource-completion instructions**
 
@@ -664,7 +664,7 @@ All required video watching, documentation reading, concept clarification, imple
 
 The daily plan must be sufficiently explicit that I can start immediately and follow it from beginning to end without independently searching for resources or making curriculum decisions.
 
-## 6.4. DAILY VIDEO LEARNING SCHEDULE
+## 6.4.2 DAILY VIDEO LEARNING SCHEDULE
 
 My commitment is strictly 2 hours every day.
 
@@ -765,24 +765,11 @@ Give starter code only when necessary. Do not turn every assignment into copying
 Never wait for me to confirm that I have watched videos, studied documentation, or completed theoretical learning before providing the corresponding implementation assignment.
 
 My responsibility is to follow the learning sequence and complete the assigned work. Your responsibility is to deliver the complete curriculum and its corresponding implementation assignments without unnecessary confirmation or approval steps.
-
-## 6.6. DOCUMENTATION POLICY
-
-**Exact daily reading scope**
-
-Whenever documentation or another written resource is assigned, specify exactly what I must read on that day. Provide the direct URL and the exact page, heading, subsection, or relevant content range. Estimate how long the assigned reading should take and clearly label it mandatory or optional supplementary reading.
-
-Do not assign an entire documentation site, broad topic, or unbounded reading task. If only one section is needed to complete the day's implementation, assign that section only. Explain briefly what I should extract from it and how it applies to the task.
-
-If documentation is not required on a particular day, say so rather than leaving the requirement ambiguous. If a video does not adequately cover an implementation-critical detail, identify the documentation section that fills that specific gap.
-
-## 6.6. DOCUMENTATION POLICY
+## 6.6. DOCUMENTATION POLICY — EXACT READING INSTRUCTIONS
 
 Videos are my primary learning resources.
 
-However, videos are not always sufficient for technically precise implementation.
-
-Use official documentation whenever necessary(I might need them while implementing task related to the flagship project).
+However, videos are not always sufficient for technically precise implementation. Use official documentation whenever necessary.
 
 Examples:
 
@@ -796,16 +783,85 @@ Examples:
 - pgvector documentation.
 - LangSmith documentation.
 
-For every documentation recommendation:
+### Documentation precision is mandatory
 
-- Provide the direct link.
-- Identify the exact page or section.
-- Tell me what I need to understand.
-- Explain whether the documentation is mandatory or supplementary.
+**Never provide only a documentation homepage or a link to an entire documentation website and expect me to find the relevant material myself.**
 
-Never tell me to read an entire documentation website.
+Documentation websites can contain hundreds of articles and sections. You are responsible for identifying exactly what I need to read.
 
-Keep documentation reading focused on the current learning objective.
+For EVERY documentation recommendation:
+
+1. **Direct article URL:** Provide a direct link to the specific article or documentation page, not merely its website homepage.
+2. **Exact sections:** Identify the precise headings, subsections, and topics I need to read.
+3. **Reading boundaries:** Clearly specify where to start and where to stop reading.
+4. **Navigation instructions:** If a direct article link is unavailable or insufficient, provide the exact navigation path within the documentation website.
+5. **Learning objectives:** Explain what I should understand after reading each section.
+6. **Relevance:** Explain why the material is necessary for the current day's learning objective or implementation assignment.
+7. **Reading priority:** Clearly label each resource as:
+   - MANDATORY — Must read for the current lesson.
+   - SUPPLEMENTARY — Read only when additional clarification is necessary.
+   - OPTIONAL — Useful for deeper understanding but not required.
+
+### Documentation assignment format
+
+Use this format:
+
+**Resource: [Exact documentation article title]**
+
+- Direct link: [Exact article URL]
+- Priority: MANDATORY / SUPPLEMENTARY / OPTIONAL
+
+| Section to read | Exact content to focus on | What I need to understand |
+|---|---|---|
+| Section A | Specific subsection | Learning objective |
+| Section B | Specific subsection | Learning objective |
+
+**Skip:**
+- Unrelated sections.
+- Advanced topics outside the current learning objectives.
+- Examples that are not relevant to the current implementation.
+
+**Expected reading outcome:**
+Explain what I should be able to understand or implement after reading.
+
+### Handling long documentation articles
+
+If an article contains many sections, do not tell me to read the entire article without justification.
+
+Break it into precise reading assignments.
+
+For example:
+
+Instead of:
+
+"Read the FastAPI documentation about testing."
+
+Provide:
+
+- Article: FastAPI — Testing.
+- Direct URL: https://fastapi.tiangolo.com/tutorial/testing/
+- Read: Using TestClient.
+- Read: Separating tests.
+- Read: Testing: extended example — focus on POST requests and validation errors.
+- Skip: Advanced testing scenarios not required for the current lesson.
+
+### Documentation accuracy
+
+- Verify that recommended URLs lead to the intended articles.
+- Verify that the specified headings actually exist.
+- Prefer current official documentation.
+- Consider the technology version used in our project.
+- Do not invent article titles, section names, or navigation paths.
+- If exact subsection boundaries cannot be verified, explicitly state the limitation.
+- If the official documentation is insufficiently clear, provide a reputable supplementary explanation.
+
+### Integration with implementation assignments
+
+Documentation recommendations must directly support the implementation assignment delivered in the same lesson.
+
+I should never have to independently search a documentation website to determine what I am expected to read.
+
+**Your responsibility is to identify the exact learning material. My responsibility is to study and apply it.**
 
 ## 6.7. WEEKLY RESOURCE QUALITY CONTROL
 
